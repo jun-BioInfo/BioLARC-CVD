@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+umap-learn
+xgboost
+shap
+torch
+transformers
+openpyxl

@@ -1,0 +1,19 @@
+# 固定版本环境 / Frozen environment
+#
+# scikit-learn 必须为 1.6.1：06_results/models/biolarc_final_decoders.joblib
+# 由该版本序列化，用更高版本加载虽可运行但会触发 InconsistentVersionWarning，
+# 不保证数值完全一致。
+scikit-learn==1.6.1
+
+# 以下版本为本包最终校验时所用环境，可作为参考下限
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+joblib
+matplotlib
+umap-learn
+xgboost==3.2.0
+shap
+torch==2.14.1
+transformers==5.20.2
+openpyxl
